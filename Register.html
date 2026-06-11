@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+:root{
+    --primary:#0d6efd;
+    --accent:#ff6b35;
+    --accent-light:#fff0eb;
+    --dark:#0e1623;
+    --text-light:#7a8fa6;
+    --border:#e0e8f2;
+    --light-bg:#f4f7fb;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #0e1623 0%,
+        #1a2f50 50%,
+        #0d3272 100%
+    );
+
+    position:relative;
+}
+/* Background Shapes */
+
+.shape{
+    position:absolute;
+    border-radius:50%;
+    opacity:.08;
+}
+
+.shape1{
+    width:450px;
+    height:450px;
+    background:radial-gradient(circle,#0d6efd,transparent);
+    top:-150px;
+    right:-120px;
+}
+
+.shape2{
+    width:350px;
+    height:350px;
+    background:radial-gradient(circle,#ff6b35,transparent);
+    bottom:-120px;
+    left:-100px;
+}
+
+.shape3{
+    width:180px;
+    height:180px;
+    background:radial-gradient(circle,#ffffff,transparent);
+    top:40%;
+    left:30%;
+}
+
+.register-card{
+    width:100%;
+    max-width:720px;
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:18px;
+    padding:35px;
+    box-shadow:0 4px 24px rgba(14,22,35,0.08);
+}
+
+.register-header{
+    text-align:center;
+    margin-bottom:28px;
+}
+
+.header-icon{
+    width:60px;
+    height:60px;
+    margin:auto;
+    margin-bottom:15px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:14px;
+
+    background:var(--accent-light);
+    color:var(--accent);
+
+    font-size:24px;
+}
+
+.register-header h2{
+    color:var(--dark);
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:6px;
+}
+
+.register-header p{
+    color:var(--text-light);
+    font-size:14px;
+}
+
+/* Form Grid */
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.input-group{
+    position:relative;
+}
+
+.input-group i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:var(--accent);
+}
+
+.input-group input{
+    width:100%;
+    height:52px;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding-left:45px;
+    padding-right:15px;
+    font-size:14px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-group input:focus{
+    border-color:var(--accent);
+    box-shadow:0 0 0 4px rgba(255,107,53,.12);
+}
+
+/* Button */
+
+.btn-wrapper{
+    text-align:center;
+    margin-top:22px;
+}
+
+.btn-register{
+    width:220px;
+    height:48px;
+
+    border:none;
+    border-radius:12px;
+
+    background:var(--accent);
+    color:#fff;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    transition:.3s;
+}
+
+.btn-register:hover{
+    background:#e85a25;
+    transform:translateY(-2px);
+}
+
+/* Footer */
+
+.footer-link{
+    text-align:center;
+    margin-top:20px;
+    color:var(--text-light);
+    font-size:14px;
+}
+
+.footer-link a{
+    color:var(--accent);
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .register-card{
+        max-width:420px;
+        padding:25px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .register-header h2{
+        font-size:24px;
+    }
+
+    .btn-register{
+        width:100%;
+    }
+}
+
+</style>
+</head>
+<body>
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+
+<div class="register-card">
+
+    <div class="register-header">
+
+        <div class="header-icon">
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <h2>Join New Lucknow Brothers</h2>
+
+        <p>Create your account to start shopping.</p>
+
+    </div>
+
+    <form>
+
+        <div class="form-grid">
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="First Name">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Last Name">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Email Address">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-phone"></i>
+                <input type="text" placeholder="Mobile Number">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Password">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-shield-halved"></i>
+                <input type="password" placeholder="Confirm Password">
+            </div>
+
+        </div>
+
+        <div class="btn-wrapper">
+            <button type="submit" class="btn-register">
+                <i class="fa-solid fa-user-plus"></i>
+                Create Account
+            </button>
+        </div>
+
+    </form>
+
+    <div class="footer-link">
+        Already have an account?
+        <a href="#">Sign In</a>
+    </div>
+
+</div>
+
+</body>
+</html>

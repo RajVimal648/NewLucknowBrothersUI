@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AirFlow - Premium Fan Store</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-icon"><i class="bi bi-wind"></i></span>
+      AirFlow
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="nav-icon"><i class="bi bi-search"></i></a>
+        <a href="#" class="nav-icon"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon position-relative">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="hero-bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="container">
+    <div class="row align-items-center min-vh-90">
+      <div class="col-lg-6 hero-content" data-aos="fade-right">
+        <span class="hero-badge">New Collection 2025</span>
+        <h1 class="hero-title">Feel The <span class="text-accent">Cool</span> Breeze Anywhere</h1>
+        <p class="hero-subtitle">Premium ceiling fans, tower fans & smart fans — engineered for silence, style & efficiency.</p>
+        <div class="hero-cta d-flex flex-wrap gap-3">
+          <a href="products.html" class="btn btn-primary-custom btn-lg">Shop Now <i class="bi bi-arrow-right ms-2"></i></a>
+          <a href="about.html" class="btn btn-outline-custom btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats d-flex flex-wrap gap-4 mt-5">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Products</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Customers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">4.9★</span>
+            <span class="stat-label">Rating</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 hero-image-col text-center mt-5 mt-lg-0">
+        <div class="hero-image-wrapper">
+          <div class="fan-visual">
+            <div class="fan-circle">
+              <div class="fan-blade blade-1"></div>
+              <div class="fan-blade blade-2"></div>
+              <div class="fan-blade blade-3"></div>
+              <div class="fan-blade blade-4"></div>
+              <div class="fan-center"></div>
+            </div>
+          </div>
+          <div class="floating-card card-1">
+            <i class="bi bi-lightning-charge-fill"></i>
+            <div>
+              <div class="fc-title">Energy Saver</div>
+              <div class="fc-sub">35% less power</div>
+            </div>
+          </div>
+          <div class="floating-card card-2">
+            <i class="bi bi-volume-mute-fill"></i>
+            <div>
+              <div class="fc-title">Ultra Silent</div>
+              <div class="fc-sub">&lt;28 dB noise</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section class="categories-section section-pad">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Browse By</span>
+      <h2 class="section-title">Fan Categories</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <a href="products.html" class="category-card">
+          <div class="cat-icon"><i class="bi bi-fan"></i></div>
+          <div class="cat-label">Ceiling Fans</div>
+          <div class="cat-count">120 Products</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="products.html" class="category-card active">
+          <div class="cat-icon"><i class="bi bi-wind"></i></div>
+          <div class="cat-label">Tower Fans</div>
+          <div class="cat-count">85 Products</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="products.html" class="category-card">
+          <div class="cat-icon"><i class="bi bi-laptop"></i></div>
+          <div class="cat-label">Table Fans</div>
+          <div class="cat-count">96 Products</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-3">
+        <a href="products.html" class="category-card">
+          <div class="cat-icon"><i class="bi bi-phone"></i></div>
+          <div class="cat-label">Smart Fans</div>
+          <div class="cat-count">54 Products</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products-section section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header d-flex justify-content-between align-items-end flex-wrap gap-3 mb-5">
+      <div>
+        <span class="section-tag">Hot Picks</span>
+        <h2 class="section-title mb-0">Featured Products</h2>
+      </div>
+      <a href="products.html" class="btn btn-outline-custom">View All <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-badge">Best Seller</div>
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder ceiling">
+              <div class="mini-fan">
+                <div class="mf-blade b1"></div><div class="mf-blade b2"></div>
+                <div class="mf-blade b3"></div><div class="mf-blade b4"></div>
+                <div class="mf-center"></div>
+              </div>
+            </div>
+            <div class="product-overlay">
+              <button class="ov-btn"><i class="bi bi-eye"></i></button>
+              <button class="ov-btn"><i class="bi bi-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Ceiling Fan</div>
+            <h5 class="product-name">AirFlow Prestige 52"</h5>
+            <div class="product-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              <span>(128)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₹4,999 <span class="price-old">₹6,500</span></div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-badge new">New</div>
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder tower">
+              <div class="tower-fan-icon"><i class="bi bi-moisture"></i></div>
+            </div>
+            <div class="product-overlay">
+              <button class="ov-btn"><i class="bi bi-eye"></i></button>
+              <button class="ov-btn"><i class="bi bi-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Tower Fan</div>
+            <h5 class="product-name">SlimAir Pro 42"</h5>
+            <div class="product-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+              <span>(95)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₹7,299 <span class="price-old">₹9,000</span></div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder table">
+              <div class="table-fan-icon"><i class="bi bi-wind"></i></div>
+            </div>
+            <div class="product-overlay">
+              <button class="ov-btn"><i class="bi bi-eye"></i></button>
+              <button class="ov-btn"><i class="bi bi-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Table Fan</div>
+            <h5 class="product-name">DeskBreeze Compact</h5>
+            <div class="product-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              <span>(203)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₹1,899 <span class="price-old">₹2,400</span></div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-badge smart">Smart</div>
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder smart">
+              <div class="smart-fan-icon"><i class="bi bi-phone-vibrate"></i></div>
+            </div>
+            <div class="product-overlay">
+              <button class="ov-btn"><i class="bi bi-eye"></i></button>
+              <button class="ov-btn"><i class="bi bi-heart"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Smart Fan</div>
+            <h5 class="product-name">IQBreeze WiFi Fan</h5>
+            <div class="product-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+              <span>(67)</span>
+            </div>
+            <div class="product-footer">
+              <div class="product-price">₹9,999 <span class="price-old">₹12,000</span></div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-banner section-pad">
+  <div class="container">
+    <div class="promo-card">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="promo-tag">Limited Offer</span>
+          <h2 class="promo-title">Summer Sale — Up to <span>50% Off</span></h2>
+          <p class="promo-text">Stay cool this summer with our biggest sale ever. Premium fans at unbeatable prices. Offer valid till 30th June.</p>
+          <a href="products.html" class="btn btn-white-custom mt-3">Grab the Deal <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <div class="promo-countdown d-flex justify-content-center gap-3 flex-wrap">
+            <div class="countdown-box"><span class="cd-num" id="cd-hours">08</span><span class="cd-label">Hours</span></div>
+            <div class="countdown-box"><span class="cd-num" id="cd-mins">45</span><span class="cd-label">Mins</span></div>
+            <div class="countdown-box"><span class="cd-num" id="cd-secs">30</span><span class="cd-label">Secs</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="features-section section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Why Us</span>
+      <h2 class="section-title">Why Choose AirFlow?</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="bi bi-truck"></i></div>
+          <h5>Free Shipping</h5>
+          <p>Free delivery on all orders above ₹999 anywhere in India.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+          <h5>2-Year Warranty</h5>
+          <p>Every product comes with a 2-year comprehensive warranty.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="bi bi-arrow-repeat"></i></div>
+          <h5>Easy Returns</h5>
+          <p>30-day hassle-free returns with no questions asked.</p>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="bi bi-headset"></i></div>
+          <h5>24/7 Support</h5>
+          <p>Round-the-clock customer support via chat, call, or email.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section section-pad">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Reviews</span>
+      <h2 class="section-title">What Our Customers Say</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="tc-stars">★★★★★</div>
+          <p>"The ceiling fan is whisper-quiet and keeps the whole room cool. Best purchase this summer!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">RK</div>
+            <div><strong>Rahul Kumar</strong><br><small>Delhi</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card featured">
+          <div class="tc-stars">★★★★★</div>
+          <p>"IQBreeze Smart Fan is amazing — control from my phone, schedule timers, and incredibly energy efficient."</p>
+          <div class="tc-author">
+            <div class="tc-avatar">PS</div>
+            <div><strong>Priya Sharma</strong><br><small>Mumbai</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <div class="tc-stars">★★★★☆</div>
+          <p>"Great build quality, fast delivery and excellent after-sales support. Highly recommend AirFlow!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">AM</div>
+            <div><strong>Anil Mehta</strong><br><small>Bengaluru</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section section-pad bg-light-custom">
+  <div class="container">
+    <div class="newsletter-box text-center">
+      <span class="section-tag">Stay Cool</span>
+      <h2 class="section-title">Subscribe for Exclusive Deals</h2>
+      <p class="newsletter-sub">Get the latest offers, product launches and tips right in your inbox.</p>
+      <div class="newsletter-form mt-4">
+        <div class="input-group newsletter-input-group mx-auto">
+          <input type="email" class="form-control" placeholder="Enter your email address"/>
+          <button class="btn btn-primary-custom" type="button">Subscribe <i class="bi bi-send ms-1"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="container">
+    <div class="row g-4 pb-5">
+      <div class="col-md-4">
+        <div class="footer-brand">
+          <span class="brand-icon"><i class="bi bi-wind"></i></span> AirFlow
+        </div>
+        <p class="footer-desc">India's most trusted premium fan brand. Engineering comfort, style & efficiency since 2010.</p>
+        <div class="social-links d-flex gap-3 mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">Ceiling Fans</a></li>
+          <li><a href="products.html">Tower Fans</a></li>
+          <li><a href="products.html">Table Fans</a></li>
+          <li><a href="products.html">Smart Fans</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Contact Us</h6>
+        <ul class="footer-contact">
+          <li><i class="bi bi-geo-alt"></i> 42, Industrial Area, Lucknow, UP</li>
+          <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+          <li><i class="bi bi-envelope"></i> support@airflow.in</li>
+        </ul>
+        <div class="payment-icons mt-3 d-flex flex-wrap gap-2">
+          <span class="pay-icon">Visa</span>
+          <span class="pay-icon">Mastercard</span>
+          <span class="pay-icon">UPI</span>
+          <span class="pay-icon">PayTM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>© 2025 AirFlow. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

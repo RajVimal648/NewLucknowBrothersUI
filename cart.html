@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart — AirFlow</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-icon"><i class="bi bi-wind"></i></span> AirFlow</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="nav-icon"><i class="bi bi-search"></i></a>
+        <a href="#" class="nav-icon"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon position-relative">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Cart</li>
+      </ol>
+    </nav>
+    <h1 class="page-title">Your Cart</h1>
+    <p class="page-subtitle">3 items in your bag</p>
+  </div>
+</div>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Cart Items -->
+      <div class="col-lg-8">
+        <div class="cart-table">
+
+          <!-- Cart Item 1 -->
+          <div class="cart-item">
+            <div class="cart-item-img">
+              <div class="cart-img-thumb ceiling">
+                <div class="mini-fan sm"><div class="mf-blade b1"></div><div class="mf-blade b2"></div><div class="mf-blade b3"></div><div class="mf-blade b4"></div><div class="mf-center"></div></div>
+              </div>
+            </div>
+            <div class="cart-item-details">
+              <div class="cart-item-cat">Ceiling Fan</div>
+              <div class="cart-item-name">AirFlow Prestige 52"</div>
+              <div class="cart-item-meta">Color: Antique Brass | Size: 52"</div>
+            </div>
+            <div class="cart-item-qty">
+              <div class="qty-control">
+                <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+                <span class="qty-val">1</span>
+                <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+              </div>
+            </div>
+            <div class="cart-item-price">
+              <div class="item-price">₹4,999</div>
+              <div class="item-price-old">₹6,500</div>
+            </div>
+            <button class="cart-remove"><i class="bi bi-trash3"></i></button>
+          </div>
+
+          <!-- Cart Item 2 -->
+          <div class="cart-item">
+            <div class="cart-item-img">
+              <div class="cart-img-thumb tower">
+                <div class="tower-fan-icon"><i class="bi bi-moisture"></i></div>
+              </div>
+            </div>
+            <div class="cart-item-details">
+              <div class="cart-item-cat">Tower Fan</div>
+              <div class="cart-item-name">SlimAir Pro 42"</div>
+              <div class="cart-item-meta">Color: White | Oscillation: Yes</div>
+            </div>
+            <div class="cart-item-qty">
+              <div class="qty-control">
+                <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+                <span class="qty-val">2</span>
+                <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+              </div>
+            </div>
+            <div class="cart-item-price">
+              <div class="item-price">₹14,598</div>
+              <div class="item-price-old">₹18,000</div>
+            </div>
+            <button class="cart-remove"><i class="bi bi-trash3"></i></button>
+          </div>
+
+          <!-- Cart Item 3 -->
+          <div class="cart-item">
+            <div class="cart-item-img">
+              <div class="cart-img-thumb smart">
+                <div class="smart-fan-icon"><i class="bi bi-phone-vibrate"></i></div>
+              </div>
+            </div>
+            <div class="cart-item-details">
+              <div class="cart-item-cat">Smart Fan</div>
+              <div class="cart-item-name">IQBreeze WiFi Fan</div>
+              <div class="cart-item-meta">App Control | Voice Compatible</div>
+            </div>
+            <div class="cart-item-qty">
+              <div class="qty-control">
+                <button class="qty-btn" onclick="changeQty(this,-1)">−</button>
+                <span class="qty-val">1</span>
+                <button class="qty-btn" onclick="changeQty(this,1)">+</button>
+              </div>
+            </div>
+            <div class="cart-item-price">
+              <div class="item-price">₹9,999</div>
+              <div class="item-price-old">₹12,000</div>
+            </div>
+            <button class="cart-remove"><i class="bi bi-trash3"></i></button>
+          </div>
+
+        </div>
+
+        <!-- Coupon -->
+        <div class="coupon-section mt-4">
+          <h6 class="mb-3">Have a Coupon?</h6>
+          <div class="input-group coupon-input">
+            <input type="text" class="form-control" placeholder="Enter coupon code (e.g. SUMMER20)"/>
+            <button class="btn btn-primary-custom">Apply</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="col-lg-4">
+        <div class="order-summary">
+          <h5 class="summary-title">Order Summary</h5>
+          <div class="summary-row">
+            <span>Subtotal (4 items)</span>
+            <span>₹29,596</span>
+          </div>
+          <div class="summary-row discount">
+            <span>Discount</span>
+            <span>−₹3,901</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span class="free-ship">FREE</span>
+          </div>
+          <div class="summary-row">
+            <span>Tax (GST 18%)</span>
+            <span>₹2,288</span>
+          </div>
+          <hr class="summary-divider"/>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span>₹27,983</span>
+          </div>
+          <div class="savings-tag mt-3">
+            <i class="bi bi-tag-fill"></i> You save ₹3,901 on this order!
+          </div>
+          <a href="#" class="btn btn-primary-custom w-100 mt-4 btn-checkout">
+            Proceed to Checkout <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+          <a href="products.html" class="btn btn-outline-custom w-100 mt-3">
+            <i class="bi bi-arrow-left me-2"></i> Continue Shopping
+          </a>
+
+          <!-- Trust badges -->
+          <div class="trust-badges mt-4 d-flex flex-wrap gap-3 justify-content-center">
+            <div class="trust-item"><i class="bi bi-shield-lock"></i> Secure Payment</div>
+            <div class="trust-item"><i class="bi bi-truck"></i> Free Delivery</div>
+            <div class="trust-item"><i class="bi bi-arrow-repeat"></i> Easy Returns</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Related Products -->
+<section class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">You May Also Like</span>
+      <h2 class="section-title">Recommended For You</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder ceiling">
+              <div class="mini-fan"><div class="mf-blade b1"></div><div class="mf-blade b2"></div><div class="mf-blade b3"></div><div class="mf-blade b4"></div><div class="mf-center"></div></div>
+            </div>
+            <div class="product-overlay"><button class="ov-btn"><i class="bi bi-eye"></i></button><button class="ov-btn"><i class="bi bi-heart"></i></button></div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Ceiling Fan</div>
+            <h5 class="product-name">Classic 48" White</h5>
+            <div class="product-footer">
+              <div class="product-price">₹3,299</div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder table">
+              <div class="table-fan-icon"><i class="bi bi-wind"></i></div>
+            </div>
+            <div class="product-overlay"><button class="ov-btn"><i class="bi bi-eye"></i></button><button class="ov-btn"><i class="bi bi-heart"></i></button></div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Table Fan</div>
+            <h5 class="product-name">DeskBreeze Compact</h5>
+            <div class="product-footer">
+              <div class="product-price">₹1,899</div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder smart">
+              <div class="smart-fan-icon"><i class="bi bi-phone-vibrate"></i></div>
+            </div>
+            <div class="product-overlay"><button class="ov-btn"><i class="bi bi-eye"></i></button><button class="ov-btn"><i class="bi bi-heart"></i></button></div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Smart Fan</div>
+            <h5 class="product-name">IQBreeze WiFi Fan</h5>
+            <div class="product-footer">
+              <div class="product-price">₹9,999</div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <div class="product-img-placeholder tower">
+              <div class="tower-fan-icon"><i class="bi bi-moisture"></i></div>
+            </div>
+            <div class="product-overlay"><button class="ov-btn"><i class="bi bi-eye"></i></button><button class="ov-btn"><i class="bi bi-heart"></i></button></div>
+          </div>
+          <div class="product-info">
+            <div class="product-cat">Tower Fan</div>
+            <h5 class="product-name">CoolBreeze Tower 36"</h5>
+            <div class="product-footer">
+              <div class="product-price">₹5,499</div>
+              <a href="cart.html" class="btn-add-cart"><i class="bi bi-bag-plus"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="footer-bottom text-center py-4">
+      <p>© 2025 AirFlow. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

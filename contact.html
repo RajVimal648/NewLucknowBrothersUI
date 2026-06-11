@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — AirFlow</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-icon"><i class="bi bi-wind"></i></span> AirFlow</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="nav-icon"><i class="bi bi-search"></i></a>
+        <a href="#" class="nav-icon"><i class="bi bi-heart"></i></a>
+        <a href="cart.html" class="nav-icon position-relative"><i class="bi bi-bag"></i><span class="cart-badge">3</span></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Contact</li>
+      </ol>
+    </nav>
+    <h1 class="page-title">Get In Touch</h1>
+    <p class="page-subtitle">We're here to help — reach out anytime</p>
+  </div>
+</div>
+
+<section class="section-pad">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Contact Info -->
+      <div class="col-lg-4">
+        <div class="contact-info">
+          <h4 class="mb-4">Contact Information</h4>
+
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <strong>Address</strong>
+              <p>42, Industrial Area, Chinhat,<br>Lucknow, Uttar Pradesh — 226028</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210<br>+91 77889 00112</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>support@airflow.in<br>sales@airflow.in</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Mon–Sat: 9 AM – 7 PM<br>Sunday: 10 AM – 4 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-social mt-4">
+            <h6 class="mb-3">Follow Us</h6>
+            <div class="social-links d-flex gap-3">
+              <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-8">
+        <div class="contact-form-card">
+          <h4 class="mb-2">Send Us a Message</h4>
+          <p class="text-muted mb-4">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label">First Name *</label>
+              <input type="text" class="form-control custom-input" placeholder="Your first name"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Last Name *</label>
+              <input type="text" class="form-control custom-input" placeholder="Your last name"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-control custom-input" placeholder="you@email.com"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control custom-input" placeholder="+91 XXXXX XXXXX"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Subject *</label>
+              <select class="form-select custom-input">
+                <option value="">Select a subject</option>
+                <option>Product Inquiry</option>
+                <option>Order Support</option>
+                <option>Warranty Claim</option>
+                <option>Bulk/Corporate Order</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message *</label>
+              <textarea class="form-control custom-input" rows="5" placeholder="Tell us how we can help you..."></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="privacyCheck"/>
+                <label class="form-check-label" for="privacyCheck">
+                  I agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a>
+                </label>
+              </div>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-primary-custom btn-lg" id="sendBtn">
+                Send Message <i class="bi bi-send ms-2"></i>
+              </button>
+              <div class="success-msg mt-3 d-none" id="successMsg">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <strong>Message sent!</strong> We'll get back to you within 24 hours.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map section -->
+<section class="map-section">
+  <div class="container-fluid p-0">
+    <div class="map-placeholder">
+      <div class="map-overlay-content">
+        <i class="bi bi-geo-alt-fill"></i>
+        <h5>AirFlow HQ</h5>
+        <p>42, Industrial Area, Lucknow, UP</p>
+        <a href="https://maps.google.com" target="_blank" class="btn btn-primary-custom btn-sm mt-2">
+          Open in Maps <i class="bi bi-box-arrow-up-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section-pad bg-light-custom">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <span class="section-tag">Help</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion custom-accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                How long does delivery take?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Standard delivery takes 3–7 business days across India. Express delivery (1–2 days) is available for select pin codes.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                What is your return policy?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We offer a 30-day hassle-free return policy. Simply contact us within 30 days of delivery and we'll arrange a pickup at no extra cost.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                Do you offer installation service?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes! We offer professional installation for ceiling fans in 50+ cities. Add it to your cart during checkout or call us after delivery.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                What payment methods are accepted?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We accept all major credit/debit cards, UPI, Net Banking, EMI, PayTM, PhonePe, and Cash on Delivery (COD) for orders up to ₹10,000.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                What does the warranty cover?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                All AirFlow fans come with a 2-year comprehensive warranty covering manufacturing defects, motor failure, and electrical components. Physical damage is not covered.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="row g-4 pb-5">
+      <div class="col-md-4">
+        <div class="footer-brand"><span class="brand-icon"><i class="bi bi-wind"></i></span> AirFlow</div>
+        <p class="footer-desc">India's most trusted premium fan brand since 2010.</p>
+        <div class="social-links d-flex gap-3 mt-3">
+          <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Shop</h6>
+        <ul class="footer-links">
+          <li><a href="products.html">All Products</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6 class="footer-heading">Company</h6>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="footer-heading">Contact</h6>
+        <ul class="footer-contact">
+          <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+          <li><i class="bi bi-envelope"></i> support@airflow.in</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>© 2025 AirFlow. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
